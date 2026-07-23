@@ -22,7 +22,7 @@ Este repositório reúne os exercícios que desenvolvo durante meus estudos em P
 * ⏳ Tuplas
 * ✅ Dicionários
 * ⏳ Manipulação de arquivos
-* ⏳ Programação Orientada a Objetos
+* ⏳ Programação Orientada a Objetos (Em Progresso)
 
 ## Observações
 
